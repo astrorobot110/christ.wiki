@@ -4,4 +4,5 @@ Welcome to the astrorobot110/christ wiki!
 何ぞ？
 ------
 
+Markdownを雑に置いてwebから読めるいいところがなかったんです。
 超個人的に使うやつですのでそっとしておいてもらえると助かります。
